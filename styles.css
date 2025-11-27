@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  height: 100px;
+  width: 1400px;
+  background-color: grey;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1rem;
+}
+.content-wrapper {
+  display: grid;
+  grid-template-columns: auto auto auto auto auto auto;
+  justify-items: center;
+  align-content: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+.card-wrapper {
+  height: 600px;
+  width: 200px;
+  border: 1px solid black;
+  border-radius: 10px;
+  margin-left: 0.5rem;
+  margin-top: 0.5rem;
+  gap: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+.card-img1 {
+  height: 400px;
+  width: auto;
+  background-image: url(./images/img1.jpg);
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  display: flex;
+  align-items: end;
+}
+button {
+  height: 50px;
+  width: 200px;
+  margin: 10px;
+  border-radius: 10px;
+}
+h1 {
+  margin-left: 5px;
+}
+p {
+  margin-left: 5px;
+}
+.time {
+  color: rgb(119, 206, 235);
+}
+.card-img2 {
+  height: 400px;
+  width: auto;
+  background-image: url(./images/img2.jpg);
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  display: flex;
+  align-items: end;
+}
+.card-img3 {
+  height: 400px;
+  width: auto;
+  background-image: url(./images/img3.jpg);
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  display: flex;
+  align-items: end;
+}
+.card-img4 {
+  height: 400px;
+  width: auto;
+  background-image: url(./images/img4.jpg);
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  display: flex;
+  align-items: end;
+}
+.card-img5 {
+  height: 400px;
+  width: auto;
+  background-image: url(./images/img5.jpg);
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  display: flex;
+  align-items: end;
+}
+.card-img6 {
+  height: 400px;
+  width: auto;
+  background-image: url(./images/img6.jpg);
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  display: flex;
+  align-items: end;
+}
+.page-wrapper {
+  width: 1400px;
+}
